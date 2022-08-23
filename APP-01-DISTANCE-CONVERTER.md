@@ -46,7 +46,7 @@ Stage 1
 Stage 2
 ![Stage 2](https://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/App01_ActivityDiagram.jpeg)
 ### Class Diagram
-[https://github.com/Sasebolatan/co453/blob/61e4501f2ffe618bacdb24c14a4bee3b641de821/ConsoleAppProject/Images/diagram.png]
+[ConsoleAppProject/Images/diagram.png]
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
