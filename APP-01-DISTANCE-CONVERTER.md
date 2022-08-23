@@ -42,7 +42,7 @@ Only one of the the following features is required to achieve an outstanding app
 ![Stage 1](
 ![Stage 2](ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ### Class Diagram
-(https://github.com/Sasebolatan/co453/blob/master/ConsoleAppProject/Images/Screenshot%202022-08-23%20at%2016.51.01.png)
+(ConsoleAppProject/Images/Screenshot 2022-08-23 at 16.51.01.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
