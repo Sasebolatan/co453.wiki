@@ -40,9 +40,9 @@ Only one of the the following features is required to achieve an outstanding app
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
 ![Stage 1](https://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/AD_MilesToFeet.jpeg)
-![Stage 2](ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+![Stage 2](https://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/App01_ActivityDiagram.jpeg)
 ### Class Diagram
-(https://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/Screenshot%202022-08-23%20at%2016.51.01.png)
+(https://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/App01_ActivityDiagram.jpeg)
 
 ## Required Screen Shots
 ### Screen Shot 1 
