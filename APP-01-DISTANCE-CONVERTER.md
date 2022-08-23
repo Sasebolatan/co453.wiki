@@ -42,10 +42,11 @@ Only one of the the following features is required to achieve an outstanding app
 
 Stage 1
 ![Stage 1](https://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/AD_MilesToFeet.jpeg)
+
 Stage 2
 ![Stage 2](https://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/App01_ActivityDiagram.jpeg)
 ### Class Diagram
-[Class Diagram](ConsoleAppProject/Images/Screenshot 2022-08-23 at 16.51.01.png)
+[Class Diagram](https://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/Screenshot%202022-08-23%20at%2016.51.01.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
