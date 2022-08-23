@@ -39,10 +39,10 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Stage 1](ConsoleAppProject/Images/AD_MilesToFeet.jpeg)
+![Stage 1](
 ![Stage 2](ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ### Class Diagram
-(ConsoleAppProject/Images/Screenshot 2022-08-23 at 16.51.01.png)
+(https://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/Screenshot%202022-08-23%20at%2016.51.01.pnghttps://github.com/Sasebolatan/co453/blob/58b90e348e315ffae0293267a37f0c1c12f93387/ConsoleAppProject/Images/Screenshot%202022-08-23%20at%2016.51.01.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
